@@ -13,5 +13,6 @@
 
 # Code Style
 ## Functions
-`void exampleFunction(){
-}`
+    void exampleFunction(){
+        //code goes here
+    }
