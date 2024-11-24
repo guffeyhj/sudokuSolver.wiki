@@ -7,4 +7,11 @@
 * lib - Libraries that are not installed by apt
 * src - Source files (.cpp and .hpp files) 
 * Makefile - Main configuration file for make
-* 
+* LICENSE.md - License for software usage and distribution
+* README.md - Readme file for Github
+
+
+# Code Style
+## Functions
+`void exampleFunction(){
+}`
